@@ -644,4 +644,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/anushka-saini/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/anushka-saini/LeetCode/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
